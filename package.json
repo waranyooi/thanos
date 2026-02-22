@@ -25,7 +25,7 @@
     "@angular/platform-server": "11.0.5",
     "@angular/router": "11.0.5",
     "@ng-bootstrap/ng-bootstrap": "8.0.0",
-    "ajv": "7.0.1",
+    "ajv": "8.18.0",
     "ajv-keywords": "4.0.0",
     "bootstrap": "4.5.3",
     "chart.js": "2.9.4",
